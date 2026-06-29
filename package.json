@@ -1,0 +1,14 @@
+{
+  "name": "mystreams-nuvio",
+  "version": "1.0.0",
+  "description": "MyStreams provider for Nuvio — movies2watch.biz",
+  "scripts": {
+    "build": "node build.js",
+    "build:watch": "node build.js --watch",
+    "start": "npx serve . --cors -p 3000"
+  },
+  "devDependencies": {
+    "esbuild": "^0.20.0",
+    "serve": "^14.0.0"
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "mystreams",
+    "name": "MyStreams",
+    "description": "Stream movies and TV shows from movies2watch.biz",
+    "version": "1.0.0",
+    "author": "YourNameHere",
+    "supportedTypes": ["movie", "tv"],
+    "filename": "providers/mystreams.js",
+    "enabled": true,
+    "logo": "https://movies2watch.biz/images/logo.png",
+    "contentLanguage": ["en"],
+    "formats": ["m3u8", "mp4"],
+    "limited": false,
+    "disabledPlatforms": [],
+    "supportsExternalPlayer": true
+  }
+]
